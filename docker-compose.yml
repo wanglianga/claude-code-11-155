@@ -1,0 +1,8 @@
+services:
+  sudoku-workbench:
+    build: .
+    image: sudoku-workbench:1.0.0
+    container_name: sudoku-workbench
+    ports:
+      - "8080:80"
+    restart: unless-stopped
